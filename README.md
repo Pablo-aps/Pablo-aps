@@ -30,16 +30,6 @@ On the other, I design the schema, review the PRs and carry the pager when it br
 That combination is the point: most payment products fail not on code
 and not on regulation, but on the gap between the two.
 
-## Selected engineering decisions
-
-- **Around 650 tests, and most of them are integration tests.** Backend suites run against a real database rather than mocks — auth, RBAC, step-up, lock-outs, races on single-use tokens. Unit tests are reserved for pure calculation, where they are actually worth their maintenance cost.
-- **Idempotency barriers on every money path.** A stuck purchase is re-granted through the same delivery function the reconciler uses, so manual intervention and automatic recovery can never drift apart.
-- **Inbound webhooks are journalled before they are acknowledged.** Events persist as pending before the 200 goes back and are marked done after processing; anything unfinished is replayed on restart. The earlier marker-based design silently lost operator replies when the process died between marker and delivery — that is how this one came to exist.
-- **Domain definitions live in one module, never in routes.** Overdue, stalled, qualified are business rules. Copy them into handlers and the dashboard and the bot start reporting different numbers to the same team.
-- **Bootstrap secrets are never passed as CLI arguments.** Arguments leak into shell history and into `ps`. They come from the environment or from an interactive hidden prompt.
-- **Load tests report two separate capacities.** Intake and downstream delivery saturate at different points; a single number hides which one is the actual ceiling, and buying a bigger machine then fixes nothing.
-- **Documented limitations sit in the same README as the features.** A system whose weak points are written down is a system someone can be handed.
-
 <img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom_up.svg" width="100%" alt="" />
 
 ## Stack
