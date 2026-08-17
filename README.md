@@ -42,64 +42,6 @@ and not on regulation, but on the gap between the two.
 <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="" />
 <img src="https://img.shields.io/badge/ESM_Monorepo-1F2937?style=for-the-badge" alt="" />
 
-<sub><b>FRONTEND</b></sub><br>
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/Tailwind_v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/shadcn/ui-09090B?style=for-the-badge&logo=shadcnui&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/Radix_UI-161618?style=for-the-badge&logo=radixui&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/Recharts-22B5BF?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/i18next-26A69A?style=for-the-badge&logo=i18next&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/Canvas_2D_Engine-1F2937?style=for-the-badge" alt="" />
-
-<sub><b>BACKEND &amp; DATA</b></sub><br>
-<img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="" />
-
-<sub><b>WEB3</b></sub><br>
-<img src="https://img.shields.io/badge/TON-0098EA?style=for-the-badge&logo=ton&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/TON_Connect-0098EA?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/ton__proof_Auth-1F2937?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/Jettons-1F2937?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/STON.fi_DEX-1F2937?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/TRON-EF0027?style=for-the-badge&logo=tron&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/BNB_Chain-F0B90B?style=for-the-badge&logo=bnbchain&logoColor=black" alt="" />
-<img src="https://img.shields.io/badge/Telegram_Mini_Apps-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="" />
-
-<sub><b>SECURITY</b></sub><br>
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/TOTP_2FA-1F2937?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/AES--256--GCM-1F2937?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/scrypt-1F2937?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/HMAC_Webhooks-1F2937?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/CSP-1F2937?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/Rate_Limiting-1F2937?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/fail2ban-1F2937?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/RBAC-1F2937?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/Step--up_Auth-1F2937?style=for-the-badge" alt="" />
-<img src="https://img.shields.io/badge/Append--only_Audit-1F2937?style=for-the-badge" alt="" />
-
-<sub><b>INFRASTRUCTURE</b></sub><br>
-<img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/systemd-30D475?style=for-the-badge&logo=systemd&logoColor=black" alt="" />
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/Let's_Encrypt-003A70?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="" />
-
-<sub><b>TESTING &amp; QUALITY</b></sub><br>
-<img src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/ESLint-4B32C3?style=for-the-badge&logo=eslint&logoColor=white" alt="" />
-<img src="https://img.shields.io/badge/Load_Testing-1F2937?style=for-the-badge" alt="" />
-
 <sub><b>PAYMENTS ENGINEERING</b></sub><br>
 <img src="https://img.shields.io/badge/Idempotency_Barriers-1F2937?style=for-the-badge" alt="" />
 <img src="https://img.shields.io/badge/Reconciliation-1F2937?style=for-the-badge" alt="" />
